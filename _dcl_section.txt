@@ -1,0 +1,15 @@
+DOMContentLoaded', function () {
+  showSetupModal();
+  document.querySelectorAll('.mode-option').forEach(function(el) { el.addEventListener('click', selectMode); });
+  document.getElementById('modalApiKeyInput').addEventListener('input', recheckApiKey);
+  document.getElementById('startAdventureBtn').addEventListener('click', confirmSetup);
+  document.getElementById('settingsGear').addEventListener('click', function() { showSetupModal(); });
+  showSetupModal();
+  document.querySelectorAll('.mode-option').forEach(function(el) { el.addEventListener('click', selectMode); });
+  document.getElementById('modalApiKeyInput').addEventListener('input', recheckApiKey);
+  document.getElementById('startAdventureBtn').addEventListener('click', confirmSetup);
+  document.getElementById('settingsGear').addEventListener('click', function() { showSetupModal(); });
+  UIBinding.init(null);
+  var ctx = PlayerProfile.getContext(_profile);
+  if (ctx.totalRuns > 0) {
+    document.getElementById('eventTitle').te
