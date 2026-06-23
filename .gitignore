@@ -1,22 +1,22 @@
 ﻿# Temp files
-_tmp_*
-tmp_*
-_dcl_*
-_fix_dup*
-_fix_all*
-_fix_gear*
-_fix3*
-_rewrite*
-_write*
-_debug*
-_mod*
-_rebuild*
-_precise*
-_final*
-_add_init*
-_apply_fixes*
-_bugfixes*
-_inject*
-fix_gen*
-fix_ui*
-unify_event*
+# _tmp_*
+# tmp_*
+# _dcl_*
+# _fix_dup*
+# _fix_all*
+# _fix_gear*
+# _fix3*
+# _rewrite*
+# _write*
+# _debug*
+# _mod*
+# _rebuild*
+# _precise*
+# _final*
+# _add_init*
+# _apply_fixes*
+# _bugfixes*
+# _inject*
+# fix_gen*
+# fix_ui*
+# unify_event*
