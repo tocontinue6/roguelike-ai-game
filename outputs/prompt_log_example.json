@@ -1,0 +1,100 @@
+﻿{
+  "version": "1.0",
+  "exportTime": "2026-06-22T10:00:00.000Z",
+  "gameName": "AI驱动的动态叙事Roguelike系统",
+  "totalCalls": 5,
+  "promptLogs": [
+    {
+      "type": "event",
+      "timestamp": "2026-06-22T09:58:12.000Z",
+      "floor": 1,
+      "isMock": false,
+      "inputPrompt": "关卡：第1层 难度：normal HP:100/100 ATK:10 DEF:5 技能：烈焰斩\n\n生成一个合适的冒险事件。",
+      "outputJSON": {
+        "title": "尘封宝箱",
+        "intro": "倒塌的石柱间弥漫着千年的尘埃。一缕月光从穹顶裂缝漏下，照亮了墙角的宝箱——锁头上刻着古老的符文",
+        "hook": "宝箱内部传来微弱的脉动声...",
+        "choices": [
+          { "text": "轻手轻脚打开", "reward": { "atk": 2 }, "risk": {}, "preview": "小心翼翼探查" },
+          { "text": "用剑柄砸碎锁头", "reward": { "atk": 5 }, "risk": { "hp": 10 }, "preview": "暴力破解" },
+          { "text": "检查周围再开", "reward": { "hp": 15, "def": 1 }, "risk": {}, "preview": "安全第一" }
+        ],
+        "theme": "遗迹"
+      }
+    },
+    {
+      "type": "event",
+      "timestamp": "2026-06-22T09:58:35.000Z",
+      "floor": 1,
+      "isMock": false,
+      "inputPrompt": "关卡：第1层 难度：normal HP:100/100 ATK:12 DEF:5 技能：烈焰斩\n\n生成一个合适的冒险事件。",
+      "outputJSON": {
+        "title": "面具商人",
+        "intro": "一个戴着陶瓷面具的瘦高人影蹲坐在路边，面前摆着五个形态各异的面具",
+        "hook": "面具的眼眶中闪烁着幽光...",
+        "choices": [
+          { "text": "购买勇者面具", "reward": { "atk": 4 }, "risk": { "hp": 10 }, "preview": "战斗力提升" },
+          { "text": "购买守护面具", "reward": { "def": 4 }, "risk": {}, "preview": "防御力提升" },
+          { "text": "全部买下", "reward": { "hp": 20, "atk": 3, "def": 3 }, "risk": { "hp": 20 }, "preview": "大出血" }
+        ],
+        "theme": "商人"
+      }
+    },
+    {
+      "type": "difficultyConfig",
+      "timestamp": "2026-06-22T09:57:00.000Z",
+      "floor": 0,
+      "isMock": true,
+      "inputPrompt": "难度模式：easy",
+      "outputJSON": {
+        "enemyHpMult": 0.6,
+        "enemyAtkMult": 0.6,
+        "enemyDefMult": 0.6,
+        "rewardMult": 0.8,
+        "healMult": 1.5,
+        "negativeEventWeight": 0.15,
+        "positiveEventWeight": 0.5,
+        "growthPerFloor": 1.04,
+        "riskRewardRatio": 0.6,
+        "description": "轻松休闲，低风险"
+      }
+    },
+    {
+      "type": "difficultyConfig",
+      "timestamp": "2026-06-22T09:57:30.000Z",
+      "floor": 5,
+      "isMock": true,
+      "inputPrompt": "难度模式：hard 关卡：第5层",
+      "outputJSON": {
+        "enemyHpMult": 1.56,
+        "enemyAtkMult": 1.51,
+        "enemyDefMult": 1.46,
+        "rewardMult": 1.5,
+        "healMult": 0.7,
+        "negativeEventWeight": 0.45,
+        "positiveEventWeight": 0.3,
+        "growthPerFloor": 1.1,
+        "riskRewardRatio": 1.8,
+        "description": "高难度高回报（第5层）"
+      }
+    },
+    {
+      "type": "event",
+      "timestamp": "2026-06-22T09:59:00.000Z",
+      "floor": 3,
+      "isMock": false,
+      "inputPrompt": "关卡：第3层 难度：hard HP:72/110 ATK:16 DEF:7 技能：烈焰斩,吸血之刃\n\n生成一个合适的冒险事件。",
+      "outputJSON": {
+        "title": "血池倒影",
+        "intro": "一汪暗红色的血池倒映出的不是你，而是另一个你——它在对你微笑",
+        "hook": "倒影缓缓伸出了手...",
+        "choices": [
+          { "text": "伸手触碰倒影", "reward": { "atk": 5, "buffs": { "critRate": 0.1 } }, "risk": { "hp": 20 }, "preview": "直面黑暗" },
+          { "text": "用剑搅动血池", "reward": { "atk": 2, "def": 2 }, "risk": { "hp": 5 }, "preview": "试探危险" },
+          { "text": "迅速离开", "reward": {}, "risk": {}, "preview": "远离不祥" }
+        ],
+        "theme": "诅咒"
+      }
+    }
+  ]
+}
